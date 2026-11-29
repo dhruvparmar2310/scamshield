@@ -8,7 +8,7 @@ const navigation = [
   { href: '/', label: 'Home' },
   { href: '/scam-checker', label: 'Message Checker' },
   { href: '/url-checker', label: 'URL Checker' },
-  { href: '/quiz', label: 'Cybersecurity Quiz' },
+  // { href: '/quiz', label: 'Cybersecurity Quiz' },
   { href: '/scan-history', label: 'Scan History' }
 ]
 

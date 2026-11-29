@@ -16,7 +16,7 @@ export default function Footer() {
         <p>
           Developed by{" "}
           <a
-            href="https://dhanparmar.netlify.app"
+            href="https://dhruvparmar.vercel.app"
             target="_blank"
             rel="noreferrer"
           >
